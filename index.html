@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>gujarati trader™</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1294190469194556');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1294190469194556&ev=PageView&noscript=1"
+    /></noscript>
+    
+    <style>
+        .telegram-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 0 15px rgba(0, 198, 255, 0.6);
+            animation: pulseGlow 1.8s infinite alternate ease-in-out;
+        }
+
+        @keyframes pulseGlow {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 15px rgba(0, 198, 255, 0.5);
+            }
+            100% {
+                transform: scale(1.04);
+                box-shadow: 0 0 30px rgba(0, 198, 255, 0.9);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        
+        <div class="logo-section">
+            <div class="logo-circle">
+                <img src="at 1.09.06 AM.jpeg" alt="Logo">
+            </div>
+        </div>
+
+        <div class="title-section">
+            <span class="crown">👑</span>
+            <h1>gujarati trader™</h1>
+            <span class="crown">👑</span>
+        </div>
+
+        <p class="subtitle">✓ Trusted learning community</p>
+
+        <div class="members-badge">
+            👥 Active Members: <span id="memberCount" style="color: #00c853 !important; font-weight: bold !important; display: inline-block !important;">98,750</span>
+        </div>
+
+        <div class="tags-container">
+            <div class="tag">24/7 Updates</div>
+            <div class="tag">Free to Join</div>
+        </div>
+
+        <a href="https://t.me/+sy1piZsSI4lkYzdl" class="telegram-btn" target="_blank" onclick="fbq('track', 'Contact');">
+            🚀 Join on Telegram <span>+</span>
+        </a>
+
+        <div class="features-list">
+            <div class="feature-item">
+                <span class="check-icon">✓</span> Market Insights & Discussions
+            </div>
+            <div class="feature-item">
+                <span class="check-icon">✓</span> Learn with Experts
+            </div>
+            <div class="feature-item">
+                <span class="check-icon">✓</span> Practical Strategies
+            </div>
+        </div>
+
+        <div class="footer-text">
+            ⚡ Stay Ahead with Smart Learning
+        </div>
+
+    </div>
+
+    <!-- Nayi Live Background Counting Script -->
+    <script>
+        function startCounter() {
+            let obj = document.getElementById("memberCount");
+            if (!obj) return;
+
+            let start = 98750; // Yahan se counting fast shuru hogi
+            let end = 100000;  // Pehle 1 Lakh tak tezi se jayega
+            let duration = 2000; // 2 seconds me fast loading poori hogi
+            let startTime = null;
+
+            function step(timestamp) {
+                if (!startTime) startTime = timestamp;
+                let progress = timestamp - startTime;
+                
+                // Fast calculation
+                let current = Math.min(Math.floor((progress / duration) * (end - start) + start), end);
+                obj.innerText = current.toLocaleString('en-US');
+
+                if (progress < duration) {
+                    window.requestAnimationFrame(step);
+                } else {
+                    // Jab 1 lakh poora ho jaye, tab dhire-dhire badhne wala code shuru ho
+                    startInfiniteCounting();
+                }
+            }
+            window.requestAnimationFrame(step);
+        }
+
+        // Yeh function 1 lakh ke baad har 2 second me 1 se 3 member badhayega
+        function startInfiniteCounting() {
+            let obj = document.getElementById("memberCount");
+            setInterval(() => {
+                // Pehle text me se comma (,) hatakar number nikalenge
+                let currentVal = parseInt(obj.innerText.replace(/,/g, ''));
+                
+                // Randomly 1, 2 ya 3 member badhane ke liye
+                let randomIncrease = Math.floor(Math.random() * 3) + 1; 
+                currentVal += randomIncrease;
+                
+                // Naya number wapas comma lagakar screen par show karenge
+                obj.innerText = currentVal.toLocaleString('en-US');
+            }, 2000); // 2000 milliseconds yani har 2 second me badhega
+        }
+
+        // Check load state
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", startCounter);
+        } else {
+            startCounter();
+        }
+    </script>
+
+</body>
+</html>
